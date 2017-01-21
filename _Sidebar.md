@@ -13,3 +13,4 @@ GRAD Fortifications
 * [[removeFort]]
 * [[allowDemolition]]
 * [[setCollisionDebugMode]]
+* [[initDropCrate]]

@@ -4,3 +4,4 @@ There are a number of functions that allow you to further configure the fortific
 * [`grad_fortifications_fnc_removeFort`](removeFort) - Remove fortifications from a unit's virtual inventory.
 * [`grad_fortifications_fnc_allowDemolition`](allowDemolition) - Sets if a unit can demolish fortifications.
 * [`grad_fortifications_fnc_setCollisionDebugMode`](setCollisionDebugMode) - Turns collision debug mode on or off.
+* [`grad_fortifications_fnc_initDropCrate`](initDropCrate) - Makes an object a fortification container.
