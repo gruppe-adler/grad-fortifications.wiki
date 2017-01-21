@@ -1,4 +1,3 @@
-## Configuration
 Add the class `CfgGradFortifications` to your `description.ext` and set any of these attributes to configure the module:
 
 Attribute          | Default Value | Explanation
