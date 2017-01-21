@@ -1,0 +1,39 @@
+## Dependencies
+* [CBA_A3](https://github.com/CBATeam/CBA_A3)
+* [ACE3](https://github.com/acemod/ACE3)
+
+## Manually
+1. Create a folder in your mission root folder and name it `modules`. Then create one inside there and call it `grad-fortifications`.
+2. Download the contents of this repository ( there's a download link at the side ) and put it into the directory you just created.
+3. Append the following lines of code to the `description.ext`:
+
+```sqf
+#include "modules\grad-fortifications\grad_fortifications.hpp"
+
+class CfgFunctions {
+    #include "modules\grad-fortifications\cfgFunctions.hpp"
+};
+
+class RscTitles {
+    #include "modules\grad-fortifications\dialog\hint\title.hpp"
+};
+```
+
+## Via `npm`
+_for details about what npm is and how to use it, look it up on [npmjs.com](https://www.npmjs.com/)_
+
+1. Install package `grad-fortifications` : `npm install --save grad-fortifications`
+2. Append the following lines of code to the `description.ext`:
+
+```sqf
+#define MODULES_DIRECTORY node_modules
+#include "node_modules\grad-fortifications\grad_fortifications.hpp"
+
+class CfgFunctions {
+    #include "node_modules\grad-fortifications\cfgFunctions.hpp"
+};
+
+class RscTitles {
+    #include "node_modules\grad-fortifications\dialog\hint\title.hpp"
+};
+```
