@@ -1,5 +1,5 @@
 ## grad_fortifications_fnc_canTake
-Adds fortifications to the virtual inventory of a unit. Effect is global.
+Checks if a unit has enough space in its virtual inventory to take fortifications.
 
 ## Syntax
 `[unit, type, amount, showMessage] call grad_fortifications_fnc_canTake`
