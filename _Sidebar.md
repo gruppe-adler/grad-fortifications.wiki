@@ -10,7 +10,8 @@ GRAD Fortifications
 
 ### [[Functions]]
 * [[addFort]]
-* [[removeFort]]
 * [[allowDemolition]]
-* [[setCollisionDebugMode]]
+* [[canTake]]
 * [[initDropCrate]]
+* [[removeFort]]
+* [[setCollisionDebugMode]]

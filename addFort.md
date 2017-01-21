@@ -1,5 +1,6 @@
 ## grad_fortifications_fnc_addFort
-Adds fortifications to the virtual inventory of a unit. Effect is global.
+Adds fortifications to the virtual inventory of a unit. Effect is global.  
+This will add the fortifications even if the unit's virtual inventory is full.
 
 ## Syntax
 `[unit, type, amount] call grad_fortifications_fnc_addFort`
