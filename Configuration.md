@@ -2,6 +2,7 @@ Add the class `CfgGradFortifications` to your `description.ext` and set any of t
 
 Attribute          | Default Value | Explanation
 -------------------|---------------|-----------------------------------------------------
+boundingBoxSize    | 1             | Global size factor of bounding box - smaller means collision detection is less strict
 canDemolishDefault | 1             | Can anyone demolish fortifications by default? (1/0)
 demolishTimeFactor | 1             | Higher means demolitions take longer.
 inventorySize      | 999999        | Size of the virtual inventory of units.
@@ -10,7 +11,7 @@ Now create classes for all fortifications that you want to configure in `CfgGrad
 
 Attribute       | Default Value                   | Explanation
 ----------------|---------------------------------|----------------------------------------------------------------------------------------------------------------------------------------
-boundingBoxSize | 1                               | Size factor of bounding box - smaller means collision detection is less strict
+boundingBoxSize | 1                               | Size factor of bounding box for this fortification - smaller means collision detection is less strict - is factored into global boundingBoxSize
 canCollide      | 0                               | Can this fortification be placed while colliding with other objects? (1/0)
 canDemolish     | 1                               | Can this fortification be demolished? (1/0)
 canFloat        | 0                               | Can this fortification be placed while floating? (1/0)
