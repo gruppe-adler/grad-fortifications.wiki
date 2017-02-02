@@ -30,7 +30,7 @@ HEMTT Container | 600
 
 
 ## Build Fortifications
-Select a fortification from the virtual inventory and hit *Build* to start placement. Collision lines will be drawn around the object. If any line is red, that line is colliding with something. If all lines are yellow, the fortification is not on the ground.
+Select a fortification from the virtual inventory and hit *Build* to start placement. Collision lines will be drawn around the object. If any line is red, that line is colliding with something. If all lines are yellow, the fortification is not on the ground. If everything is okay, click left to place the fortification. Depending on configuration, you, your group or your side is now the owner of the fortification.
 
 Use the mousewheel to manipulate the fortification. Use any of these modifier keys:
 
@@ -46,10 +46,13 @@ alt          | increase speed of other manipulations
 ## Drop Fortifications
 Select a fortification from the virtual inventory and click on *Drop*. This will create a wooden crate near your current position. You and other players can interact with this crate with ACE and drag or carry it, load it into vehicles, pick it back up, or build it directly. When canceling the placement of a fortification that you started directly, the fortification will go back into its crate on the current position.
 
-## Demolish Fortifications
-By default you can demolish fortifications that you and other players placed. This is configurable. Interact with a fortification with ACE, then select *Demolish fortification*. The time it takes to demolish depends on the size of the fortification.
+## Pack Up Fortifications
+The owner(s) of a fortification can pack it up to reuse it. Interact with a fortification with ACE and select *Pack up fortification*. Once the progress bar is done, the fortification will be put into a crate that can then be picked up or moved.
 
-## Before you go
-That's all you will need most of the time. However if you need more control for your mission, there are a number of functions that allow you to fine tune the system.
+## Demolish Fortifications
+By default you can demolish fortifications that you and other players placed. This is configurable. Interact with a fortification with ACE, then select *Demolish fortification*. The time it takes to demolish depends on the size and ownership of the fortification.
+
+## Next Page
+Now that we have configured the module, let's take a look at the tools we have to implement it in our mission.
 
 [![](http://i.imgur.com/G0ZmvsF.png)](Functions)
