@@ -12,3 +12,4 @@ Function                                                                 | Descr
 [`grad_fortifications_fnc_setBuildTimeFactor`](setBuildTimeFactor)       | Sets build time factor for a unit.
 [`grad_fortifications_fnc_setDemolishTimeFactor`](setDemolishTimeFactor) | Sets demolish time factor for a unit.
 [`grad_fortifications_fnc_setPackUpTimeFactor`](setPackUpTimeFactor)     | Sets pack up time factor for a unit.
+['grad_fortifications_fnc_startPlacement'](startPlacement)               | Use the placement system directly (i.e. for vehicles).
