@@ -29,6 +29,7 @@ canCollide            | 0                               | Can this fortification
 canDemolish           | 1                               | Can this fortification be demolished? (1/0)
 canPackUp             | 1                               | Can this fortification be packed up and reused? (1/0)
 canFloat              | 0                               | Can this fortification be placed while floating? (1/0)
+canPlaceOnRoad        | 1                               | Can this fortification be placed on roads? (1/0)
 buildTime             | dependent on actual object size | Sets building time in seconds for this type of fortification. Is affected by `buildTimeFactor`.
 demolitionTime        | dependent on actual object size | Sets demolishing time in seconds for this type of fortification. Is affected by `demolishTimeFactor`.
 packUpTime            | dependent on actual object size | Sets pack up time in seconds for this type of fortification. Is affected by `packUpTimeFactor`.
