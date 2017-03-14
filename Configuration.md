@@ -35,7 +35,7 @@ buildTime             | dependent on actual object size | Number - Sets building
 demolitionTime        | dependent on actual object size | Number - Sets demolishing time in seconds for this type of fortification. Is affected by `demolishTimeFactor`.
 packUpTime            | dependent on actual object size | Number - Sets pack up time in seconds for this type of fortification. Is affected by `packUpTimeFactor`.
 size                  | dependent on actual object size | Number - The size that this fortification takes up in the virtual inventory.
-condition             | "true"                          | String - Custom condition that will be evaluated during placement.
+condition             | "true"                          | String - Custom condition that will be evaluated during placement. Arguments passed are [fortification object, unit that is placing].
 conditionHint         | "CAN'T PLACE!"                  | String - Status that will be displayed in GUI when fotification can not be placed because of custom condition.
 
 ## Vehicles
