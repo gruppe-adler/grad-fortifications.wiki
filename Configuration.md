@@ -37,6 +37,7 @@ packUpTime            | dependent on actual object size | Number - Sets pack up 
 size                  | dependent on actual object size | Number - The size that this fortification takes up in the virtual inventory.
 condition             | "true"                          | String - Custom condition that will be evaluated during placement. Arguments passed are [fortification object, unit that is placing].
 conditionHint         | "CAN'T PLACE!"                  | String - Status that will be displayed in GUI when fotification can not be placed because of custom condition.
+onPlace               | ""                              | String - Code that is executed when the fortification is placed. Will only be executed on server. Arguments passed are [fortification object, unit that placed it].
 
 ## Vehicles
 Create the class `Vehicles` inside `CfgGradFortifications`. Inside that class, create classes for all vehicles that you want to configure. Just like the `Fortifications` configuration, this is entirely optional. These attributes are available:
