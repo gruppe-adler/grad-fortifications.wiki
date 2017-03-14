@@ -5,44 +5,46 @@ Set these attributes directly in `CfgGradFortifications`:
 
 Attribute                  | Default Value | Explanation
 ---------------------------|---------------|------------------------------------------------------------------------------------------------------------------------
-boundingBoxSizeFactor      | 1             | Global size factor of bounding box - smaller means collision detection is less strict
-canDemolishDefault         | 1             | Can anyone demolish fortifications by default? (1/0)
-canPackUpDefault           | 1             | Can fortification owners pack up fortifications by default? (1/0)
-buildTimeFactor            | 1             | Higher means building takes longer.
-demolishTimeFactor         | 1             | Higher means demolitions take longer.
-packUpTimeFactor           | 1             | Higher means packing up takes longer.
-playerInventorySize        | 70            | Size of the virtual inventory of units.
-vehicleInventorySizeFactor | 1             | Size factor for vehicle inventories.
-canStoreInLandVehicles     | 1             | Can fortifications be stored in land vehicles?
-canStoreInShips            | 1             | Can fortifications be stored in ships?
-canStoreInHelicopters      | 1             | Can fortifications be stored in helicopters?
-canStoreInPlanes           | 1             | Can fortifications be stored in planes?
-fortificationOwnerType     | "BUILDER"     | Who owns a fortification? Owner demolishes more quickly and can pack up the fortification. ("BUILDER"/"GROUP"/"SIDE")
+boundingBoxSizeFactor      | 1             | Number - Global size factor of bounding box - smaller means collision detection is less strict
+buildTimeFactor            | 1             | Number - Higher means building takes longer.
+demolishTimeFactor         | 1             | Number - Higher means demolitions take longer.
+packUpTimeFactor           | 1             | Number - Higher means packing up takes longer.
+playerInventorySize        | 70            | Number - Size of the virtual inventory of units.
+vehicleInventorySizeFactor | 1             | Number - Size factor for vehicle inventories.
+canDemolishDefault         | 1             | (1/0) - Can anyone demolish fortifications by default?
+canPackUpDefault           | 1             | (1/0) - Can fortification owners pack up fortifications by default?
+canStoreInLandVehicles     | 1             | (1/0) - Can fortifications be stored in land vehicles?
+canStoreInShips            | 1             | (1/0) - Can fortifications be stored in ships?
+canStoreInHelicopters      | 1             | (1/0) - Can fortifications be stored in helicopters?
+canStoreInPlanes           | 1             | (1/0) - Can fortifications be stored in planes?
+fortificationOwnerType     | "BUILDER"     | String - Who owns a fortification? Owner demolishes more quickly and can pack up the fortification. ("BUILDER"/"GROUP"/"SIDE")
 
 ## Fortifications
 Create the class `Fortifications` inside `CfgGradFortifications`. Inside that class, create classes for all fortifications that you want to configure. This is entirely optional. Any object will work as a fortification out of the box. However you can configure fortifications if they don't work the way you like. These attributes are available:
 
 Attribute             | Default Value                   | Explanation
 ----------------------|---------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------
-boundingBoxSizeFactor | 1                               | Size factor of bounding box for this fortification - smaller means collision detection is less strict - is factored into global boundingBoxSize
-canCollide            | 0                               | Can this fortification be placed while colliding with other objects? (1/0)
-canDemolish           | 1                               | Can this fortification be demolished? (1/0)
-canPackUp             | 1                               | Can this fortification be packed up and reused? (1/0)
-canFloat              | 0                               | Can this fortification be placed while floating? (1/0)
-canPlaceOnRoad        | 1                               | Can this fortification be placed on roads? (1/0)
-buildTime             | dependent on actual object size | Sets building time in seconds for this type of fortification. Is affected by `buildTimeFactor`.
-demolitionTime        | dependent on actual object size | Sets demolishing time in seconds for this type of fortification. Is affected by `demolishTimeFactor`.
-packUpTime            | dependent on actual object size | Sets pack up time in seconds for this type of fortification. Is affected by `packUpTimeFactor`.
-size                  | dependent on actual object size | The size that this fortification takes up in the virtual inventory.
-surfaceNormal         | 1                               | Will this fortification automatically adjust its up-vector to terrain? If set to 0, player will be unable to toggle this feature. (1/0)
+canCollide            | 0                               | (1/0) - Can this fortification be placed while colliding with other objects?
+canDemolish           | 1                               | (1/0) - Can this fortification be demolished?
+canPackUp             | 1                               | (1/0) - Can this fortification be packed up and reused?
+canFloat              | 0                               | (1/0) - Can this fortification be placed while floating?
+canPlaceOnRoad        | 1                               | (1/0) - Can this fortification be placed on roads?
+surfaceNormal         | 1                               | (1/0) - Will this fortification automatically adjust its up-vector to terrain? If set to 0, player will be unable to toggle this feature. (1/0)
+boundingBoxSizeFactor | 1                               | Number - Size factor of bounding box for this fortification - smaller means collision detection is less strict - is factored into global boundingBoxSize
+buildTime             | dependent on actual object size | Number - Sets building time in seconds for this type of fortification. Is affected by `buildTimeFactor`.
+demolitionTime        | dependent on actual object size | Number - Sets demolishing time in seconds for this type of fortification. Is affected by `demolishTimeFactor`.
+packUpTime            | dependent on actual object size | Number - Sets pack up time in seconds for this type of fortification. Is affected by `packUpTimeFactor`.
+size                  | dependent on actual object size | Number - The size that this fortification takes up in the virtual inventory.
+condition             | "true"                          | String - Custom condition that will be evaluated during placement.
+conditionHint         | "CAN'T PLACE!"                  | String - Status that will be displayed in GUI when fotification can not be placed because of custom condition.
 
 ## Vehicles
 Create the class `Vehicles` inside `CfgGradFortifications`. Inside that class, create classes for all vehicles that you want to configure. Just like the `Fortifications` configuration, this is entirely optional. These attributes are available:
 
 Attribute            | Default Value | Explanation
 ---------------------|---------------|--------------------------------------------------------------------------------------------------------------------------------------
-isStorage            | 1             | Can this type of vehicle store fortifications? (1/0)
-vehicleInventorySize | -1            | Sets inventory size of this type of vehicle. If this is set to -1, inventory size is dependent on `ace_cargo_space` value of vehicle.
+isStorage            | 1             | (1/0) - Can this type of vehicle store fortifications?
+vehicleInventorySize | -1            | Number - Sets inventory size of this type of vehicle. If this is set to -1, inventory size is dependent on `ace_cargo_space` value of vehicle.
 
 
 ## Example:
