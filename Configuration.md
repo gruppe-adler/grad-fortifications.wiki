@@ -4,7 +4,7 @@ Add the class `CfgGradFortifications` to your `description.ext` and set any of t
 Set these attributes directly in `CfgGradFortifications`:
 
 Attribute                  | Default Value | Explanation
----------------------------|---------------|------------------------------------------------------------------------------------------------------------------------
+---------------------------|---------------|---------------------------------------------------------------------------------------------------------------------------------------------
 boundingBoxSizeFactor      | 1             | Number - Global size factor of bounding box - smaller means collision detection is less strict
 buildTimeFactor            | 1             | Number - Higher means building takes longer.
 demolishTimeFactor         | 1             | Number - Higher means demolitions take longer.
@@ -18,12 +18,16 @@ canStoreInShips            | 1             | (1/0) - Can fortifications be store
 canStoreInHelicopters      | 1             | (1/0) - Can fortifications be stored in helicopters?
 canStoreInPlanes           | 1             | (1/0) - Can fortifications be stored in planes?
 fortificationOwnerType     | "BUILDER"     | String - Who owns a fortification? Owner demolishes more quickly and can pack up the fortification. ("BUILDER"/"GROUP"/"SIDE")
+onPlaceStart               | ""            | String - Code that is executed when unit starts placement. Local to unit. Passed: [unit,fort class name,local fort object]
+onPlaceCancel              | ""            | String - Code that is executed when unit cancels placement. Local to unit. Passed: [unit,fort class name,local fort object]
+onBuildStart               | ""            | String - Code that is executed when unit starts building. Local to unit. Passed: [unit,fort class name,local fort object]
+onBuildComplete            | ""            | String - Code that is executed when unit completes building and server spawns the actual object. Local to server. Passed: [unit,fort object]
 
 ## Fortifications
 Create the class `Fortifications` inside `CfgGradFortifications`. Inside that class, create classes for all fortifications that you want to configure. This is entirely optional. Any object will work as a fortification out of the box. However you can configure fortifications if they don't work the way you like. These attributes are available:
 
 Attribute             | Default Value                   | Explanation
-----------------------|---------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------
+----------------------|---------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------
 canCollide            | 0                               | (1/0) - Can this fortification be placed while colliding with other objects?
 canDemolish           | 1                               | (1/0) - Can this fortification be demolished?
 canPackUp             | 1                               | (1/0) - Can this fortification be packed up and reused?
@@ -37,7 +41,10 @@ packUpTime            | dependent on actual object size | Number - Sets pack up 
 size                  | dependent on actual object size | Number - The size that this fortification takes up in the virtual inventory.
 condition             | "true"                          | String - Custom condition that will be evaluated during placement. Arguments passed are [fortification object, unit that is placing].
 conditionHint         | "CAN'T PLACE!"                  | String - Status that will be displayed in GUI when fotification can not be placed because of custom condition.
-onPlace               | ""                              | String - Code that is executed when the fortification is placed. Will only be executed on server. Arguments passed are [fortification object, unit that placed it].
+onPlaceStart          | ""                              | String - Code that is executed when unit starts placement. Local to unit. Passed: [unit,fort class name,local fort object]. Overwrites general code.
+onPlaceCancel         | ""                              | String - Code that is executed when unit cancels placement. Local to unit. Passed: [unit,fort class name,local fort object]. Overwrites general code.
+onBuildStart          | ""                              | String - Code that is executed when unit starts building. Local to unit. Passed: [unit,fort class name,local fort object]. Overwrites general code.
+onBuildComplete       | ""                              | String - Code that is executed when unit completes building and server spawns the actual object. Local to server. Passed: [unit,fort object]. Overwrites general code.
 
 ## Vehicles
 Create the class `Vehicles` inside `CfgGradFortifications`. Inside that class, create classes for all vehicles that you want to configure. Just like the `Fortifications` configuration, this is entirely optional. These attributes are available:
