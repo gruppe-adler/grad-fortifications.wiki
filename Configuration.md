@@ -17,6 +17,7 @@ canStoreInLandVehicles     | 1             | (1/0) - Can fortifications be store
 canStoreInShips            | 1             | (1/0) - Can fortifications be stored in ships?
 canStoreInHelicopters      | 1             | (1/0) - Can fortifications be stored in helicopters?
 canStoreInPlanes           | 1             | (1/0) - Can fortifications be stored in planes?
+canStoreInContainers       | 1             | (1/0) - Can fortifications be stored in containers (anything with an inventory that's not one of the above)?
 fortificationOwnerType     | "BUILDER"     | String - Who owns a fortification? Owner demolishes more quickly and can pack up the fortification. ("BUILDER"/"GROUP"/"SIDE")
 onPlaceStart               | ""            | String - Code that is executed when unit starts placement. Local to unit. Passed: [unit,fort class name,local fort object]
 onPlaceCancel              | ""            | String - Code that is executed when unit cancels placement. Local to unit. Passed: [unit,fort class name,local fort object]
