@@ -20,3 +20,4 @@ GRAD Fortifications
 * [[setDemolishTimeFactor]]
 * [[setPackUpTimeFactor]]
 * [[startPlacement]]
+* [[storageAction]]
