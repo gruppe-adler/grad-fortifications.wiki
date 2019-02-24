@@ -28,14 +28,16 @@ onBuildComplete            | ""            | String - Code that is executed when
 Create the class `Fortifications` inside `CfgGradFortifications`. Inside that class, create classes for all fortifications that you want to configure. This is entirely optional. Any object will work as a fortification out of the box. However you can configure fortifications if they don't work the way you like. These attributes are available:
 
 Attribute             | Default Value                   | Explanation
-----------------------|---------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------
+----------------------|---------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 canCollide            | 0                               | (1/0) - Can this fortification be placed while colliding with other objects?
 canDemolish           | 1                               | (1/0) - Can this fortification be demolished?
 canPackUp             | 1                               | (1/0) - Can this fortification be packed up and reused?
 canFloat              | 0                               | (1/0) - Can this fortification be placed while floating?
 canPlaceOnRoad        | 1                               | (1/0) - Can this fortification be placed on roads?
-surfaceNormal         | 1                               | (1/0) - Will this fortification automatically adjust its up-vector to terrain? If set to 0, player will be unable to toggle this feature. (1/0)
+surfaceNormal         | 1                               | (1/0) - Default setting for surface normal up-vector.
+surfaceNormalForced   | 0                               | (1/0) - If forced, user will be unable to change from default setting.
 boundingBoxSizeFactor | 1                               | Number - Size factor of bounding box for this fortification - smaller means collision detection is less strict - is factored into global boundingBoxSize
+boundingBoxOffset     | [0,0,0]                         | Array - Offset for bounding box, vector [x,y,z].
 buildTime             | dependent on actual object size | Number - Sets building time in seconds for this type of fortification. Is affected by `buildTimeFactor`.
 demolitionTime        | dependent on actual object size | Number - Sets demolishing time in seconds for this type of fortification. Is affected by `demolishTimeFactor`.
 packUpTime            | dependent on actual object size | Number - Sets pack up time in seconds for this type of fortification. Is affected by `packUpTimeFactor`.
