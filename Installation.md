@@ -19,6 +19,25 @@ class RscTitles {
 };
 ```
 
+## Localization
+
+You will need to place the `stringtable.xml` file inside your mission's `root` folder. If you already have a stringtable.xml in use for your scenario, simply add the fortifications package into your existing `<Project>` block like so:
+
+```xml
+<!-- ... existing keys above ... -->
+        </Key>
+    </Package>
+
+    <!-- Add grad-fortifications -->
+    <Package name="fortifications">
+        <Key ID="STR_gruppe_adler_fortifications_acemenu_fortifications">
+            <English>Fortifications</English>
+            <German>Befestigungen</German>
+        </Key>
+    </Package>
+</Project>
+```
+
 ## Via `npm`
 _for details about what npm is and how to use it, look it up on [npmjs.com](https://www.npmjs.com/)_
 
