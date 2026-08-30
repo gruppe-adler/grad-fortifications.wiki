@@ -37,6 +37,7 @@ canPlaceOnRoad        | 1                               | (1/0) - Can this forti
 surfaceNormal         | 1                               | (1/0) - Default setting for surface normal up-vector.
 surfaceNormalForced   | 0                               | (1/0) - If forced, user will be unable to change from default setting.
 boundingBoxSizeFactor | 1                               | Number - Size factor of bounding box for this fortification - smaller means collision detection is less strict - is factored into global boundingBoxSize
+emptyWhenPlaced       | 0                               | (1/0) - Should this fortification be empty once placed (useful for crates, etc...).
 boundingBoxOffset     | [0,0,0]                         | Array - Offset for bounding box, vector [x,y,z].
 buildTime             | dependent on actual object size | Number - Sets building time in seconds for this type of fortification. Is affected by `buildTimeFactor`.
 demolitionTime        | dependent on actual object size | Number - Sets demolishing time in seconds for this type of fortification. Is affected by `demolishTimeFactor`.
